@@ -1,8 +1,7 @@
 # Branching Strategy
 
-
 Our branching strategy is outlined below:
-[[/images/branching_strategy.png branching strategy]]
+![branching strategy](https://github.com/thumbjive/doc/wiki/images/branching_strategy.png)
 
 ## Master branch
 The master branch is indicated at the top in orange.
