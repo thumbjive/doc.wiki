@@ -32,7 +32,7 @@
     $ git checkout <issue num>_<description>
     $ git rebase develop
     $ git rebase -i HEAD~3 # in order to squash the last 3 commits (might be more or less than 3)
-    $ git push origin <issue num>_<description> --force # be careful there because if you screw up locally you just broke your origin branch 
+    $ git push origin <issue num>_<description> --force # be careful there because if you screw up locally you just broke your remote branch 
     ```    
 
 1. Merge the feature branch into master
