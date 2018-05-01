@@ -1,4 +1,4 @@
-1. Development starts with an assigned issue.
+1. Development starts with an assigned issue in [zenhub](https://www.zenhub.com/)
 1. Cut a feature branch of develop for the issue:
 
     ```
