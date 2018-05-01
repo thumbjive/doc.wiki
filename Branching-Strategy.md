@@ -1,3 +1,5 @@
+Warning, this is my (FA) personal branching strategy - heavily inspired by http://nvie.com/posts/a-successful-git-branching-model - that slightly differs from what we are using here. I will amend it asap but in the meantime it should give an idea of what we want to achieve.
+
 Our branching strategy is outlined below:
 ![branching strategy](https://github.com/thumbjive/doc/wiki/images/branching_strategy.png)
 
@@ -62,7 +64,7 @@ All release and patch merge commit messages should use the following template:
 
 > Issue 123: Issue summary
 >
-> https://github.com/appallicious/harvist/issues/123
+> https://github.com/thumbjive/project-name/issues/123
 >    
 > Description of changes 
 > ...
