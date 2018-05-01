@@ -2,7 +2,7 @@
 
 
 Our branching strategy is outlined below:
-![chart](https://raw.githubusercontent.com/wiki/appallicious/harvist/images/branching_strategy.jpeg?token=AAOCOuIjAJR3aWdm34uMFMg1U9fBTLtwks5axBn_wA%3D%3D)
+[[/images/branching_strategy.png branching strategy]]
 
 ## Master branch
 The master branch is indicated at the top in orange.
