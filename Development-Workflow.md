@@ -1,6 +1,4 @@
 # Development Workflow
-====================
-
 
 1. Development starts with an assigned issue.
 1. Cut a feature branch of master for the issue:
