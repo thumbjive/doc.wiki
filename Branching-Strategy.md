@@ -1,5 +1,3 @@
-# Branching Strategy
-
 Our branching strategy is outlined below:
 ![branching strategy](https://github.com/thumbjive/doc/wiki/images/branching_strategy.png)
 
